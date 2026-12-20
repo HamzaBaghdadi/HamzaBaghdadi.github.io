@@ -56,7 +56,7 @@ export const experience = [
     role: "Frontend Engineer",
     company: "Layer Technologies LLC",
     start: "2024-03",
-    end: null as string | null, // null = present
+    end: "2026-12", // null = present
     summary:
       "Building and maintaining the company's Angular applications and website, from shared architecture to deployment.",
     /** Headline results, shown as stat tiles. */
